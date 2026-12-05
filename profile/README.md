@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://lumantir.com/badge/world-risk.svg" alt="World risk">
-  <img src="https://lumantir.com/badge/hormuz.svg" alt="Hormuz">
+  <img src="https://lumantir.com/badge/conflicts.svg" alt="Countries in conflict">
   <img src="https://lumantir.com/badge/ships-live.svg" alt="Ships live">
 </p>
 
