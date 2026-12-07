@@ -49,6 +49,11 @@ Six open-source projects for people and institutions that use AI and still want 
 
 Each project comes with a manifesto, and the first five with a thesis and a paper. If they help you or your institution, you can [support the work](https://lumantir.com/en/donate/).
 
+### Also for DeepSeek Harness
+
+| | Plugin | What it does | Get it |
+|---|---|---|---|
+| 🎨 | **[Pictor](https://github.com/lumantir/pictor)** | Canva inside DeepSeek Harness: the AI designs, you approve. Create, edit and export designs in your Canva account; changes to an existing design wait for your yes. | `dsh plugin add github:lumantir/pictor` |
 ### Find us
 
 [lumantir.com](https://lumantir.com) · [X](https://x.com/Lumantir) · [Instagram](https://www.instagram.com/lumantirtech) · [YouTube](https://www.youtube.com/@lumantir)
