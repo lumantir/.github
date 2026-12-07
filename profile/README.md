@@ -36,7 +36,7 @@ Every tool connects to Lumantir with your key from [lumantir.com/en/agente](http
 
 ### Keep control of your AI
 
-Six open-source projects for people and institutions that use AI and still want to own what matters: their data, their decisions, their memory and their browser. Free, MIT-licensed, and running on your own machine.
+Seven open-source projects for people and institutions that use AI and still want to own what matters: their data, their decisions, their memory, their browser and their designs. Free, MIT-licensed, and running on your own machine.
 
 | | Project | What it does | Get it |
 |---|---|---|---|
@@ -46,14 +46,14 @@ Six open-source projects for people and institutions that use AI and still want 
 | 🧾 | **[Probum](https://github.com/lumantir/probum)** | A verifiable receipt for every AI answer used in a decision: signed, hash-chained, checkable by anyone. | `pip install probum` |
 | 🗂️ | **[Archivum](https://github.com/lumantir/archivum)** | The institution's memory for AI, in plain files it owns, approved by a person and exportable at any time. | `pip install archivum-ai` |
 | 🧭 | **[Tutela](https://github.com/lumantir/tutela)** | An AI may use your browser, under guard: allowed and blocked sites, your yes before risky actions, a journal of every click. | `pip install tutela` |
+| 🎨 | **[Pigmentum](https://github.com/lumantir/pigmentum)** | Let any AI use Canva. You approve. A guard between any AI client and your Canva account: saving, deleting pages, commenting and publishing wait for your yes, with export limits and a journal. | `pip install pigmentum` |
 
 Each project comes with a manifesto, and the first five with a thesis and a paper. If they help you or your institution, you can [support the work](https://lumantir.com/en/donate/).
 
-### Let any AI use Canva
+Everything here is created and maintained by [Rafael Ward](https://rafacriou.com/).
 
-| | Tool | What it does | Get it |
-|---|---|---|---|
-| 🎨 | **[Pigmentum](https://github.com/lumantir/pigmentum)** | Let any AI use Canva. You approve. A guard between any AI client and your Canva account: saving, deleting pages, commenting and publishing wait for your yes, with export limits and a journal. | `pip install pigmentum` |
+<p align="center"><a href="https://lumantir.com/en/donate/"><img alt="Donate to Lumantir" src="https://img.shields.io/badge/Donate-support_the_work-F0A019?labelColor=0F0E0D&style=for-the-badge"></a></p>
+
 ### Find us
 
 [lumantir.com](https://lumantir.com) · [X](https://x.com/Lumantir) · [Instagram](https://www.instagram.com/lumantirtech) · [YouTube](https://www.youtube.com/@lumantir)
