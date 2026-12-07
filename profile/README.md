@@ -32,6 +32,22 @@
 
 Every tool connects to Lumantir with your key from [lumantir.com/en/agente](https://lumantir.com/en/agente/). AI agents can also connect directly to the MCP server at `https://lumantir.com/mcp`.
 
+---
+
+### Keep control of your AI
+
+Five open-source projects for institutions that use AI and still want to own what matters: their data, their decisions and their memory. Free, MIT-licensed, and running on your own machine.
+
+| | Project | What it does | Get it |
+|---|---|---|---|
+| 🎭 | **[VelumOS](https://github.com/lumantir/velumos)** | Use AI on sensitive spreadsheets without sending identities. The AI sees only codes; names come back only on your screen. | `pip install velumos` · [open the page](https://lumantir.github.io/velumos/) |
+| 🏛️ | **[Dominium](https://github.com/lumantir/dominium)** | Who owns your AI: data, route, machine, exit and control. A skill for Claude that reviews an AI plan and returns a scorecard and a 30/90/180-day plan. | [Claude skill](https://github.com/lumantir/dominium/releases/latest) |
+| 🛡️ | **[Capistrum](https://github.com/lumantir/capistrum)** | No blank power of attorney. A permission firewall between an AI agent and its MCP tools. | `pip install capistrum` |
+| 🧾 | **[Probum](https://github.com/lumantir/probum)** | A verifiable receipt for every AI answer used in a decision: signed, hash-chained, checkable by anyone. | `pip install probum` |
+| 🗂️ | **[Archivum](https://github.com/lumantir/archivum)** | The institution's memory for AI, in plain files it owns, approved by a person and exportable at any time. | `pip install archivum-ai` |
+
+Each project comes with a manifesto, a thesis and a paper. If they help you or your institution, you can [support the work](https://lumantir.com/en/donate/).
+
 ### Find us
 
 [lumantir.com](https://lumantir.com) · [X](https://x.com/Lumantir) · [Instagram](https://www.instagram.com/lumantirtech) · [YouTube](https://www.youtube.com/@lumantir)
