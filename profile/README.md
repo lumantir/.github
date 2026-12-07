@@ -3,24 +3,51 @@
 </p>
 
 <h1 align="center">L U M A N T I R</h1>
-<p align="center"><b>We compute the future.</b></p>
-<p align="center">The whole world, live: ships, aircraft, conflicts, markets, sky and sea. One screen, as it happens.<br>And open tools, so that whoever uses AI stays in charge of it.</p>
+<p align="center"><b>We compute the future and control the AI.<br>Never the other way around.</b></p>
+
+<p align="center">
+  <a href="#keep-control-of-your-ai">🛡️ Control your AI</a> &nbsp;·&nbsp;
+  <a href="#see-the-world">🌍 See the world</a> &nbsp;·&nbsp;
+  <a href="https://lumantir.com/en/papers/manifesto/">📖 Manifesto</a> &nbsp;·&nbsp;
+  <a href="https://lumantir.com/en/donate/">💛 Support</a>
+</p>
+
+---
+
+### Keep control of your AI
+
+Open-source tools so that whoever uses AI stays in charge of it: their data, their decisions, their memory, their browser and their designs. Free, MIT-licensed, and running on your own machine. Read why in the [manifesto](https://lumantir.com/en/papers/manifesto/) ([PDF](https://lumantir.com/teses/manifesto.en.pdf)).
+
+**The path.** Five tools, one for each moment where an institution starts to lose control of its AI. Each works on its own; together they cover the whole way.
+
+| Tool | What it does |
+|---|---|
+| 1 · 🏛️ **[Dominium](https://github.com/lumantir/dominium)**<br><sub>the diagnosis</sub> | Who owns your AI: data, route, machine, exit and control. A skill for Claude that reviews an AI plan and returns a scorecard and a 30/90/180-day plan.<br>[Claude skill](https://github.com/lumantir/dominium/releases/latest) |
+| 2 · 🎭 **[VelumOS](https://github.com/lumantir/velumos)**<br><sub>what leaves</sub> | Use AI on sensitive spreadsheets without sending identities. The AI sees only codes; names come back only on your screen.<br>`pip install velumos` · [open the page](https://lumantir.github.io/velumos/) |
+| 3 · 🛡️ **[Capistrum](https://github.com/lumantir/capistrum)**<br><sub>what the agent does</sub> | No blank power of attorney. A permission firewall between an AI agent and its MCP tools.<br>`pip install capistrum` |
+| 4 · 🧾 **[Probum](https://github.com/lumantir/probum)**<br><sub>what can be proved</sub> | A verifiable receipt for every AI answer used in a decision: signed, hash-chained, checkable by anyone.<br>`pip install probum` |
+| 5 · 🗂️ **[Archivum](https://github.com/lumantir/archivum)**<br><sub>what stays</sub> | The institution's memory for AI, in plain files it owns, approved by a person and exportable at any time.<br>`pip install archivum-ai` |
+
+**AI in your apps, under guard.** The same idea for the tools you already use every day: the AI may use them, but your rules decide.
+
+| Tool | What it does |
+|---|---|
+| 🧭 **[Tutela](https://github.com/lumantir/tutela)**<br><sub>your browser</sub> | An AI may use your browser, under guard: allowed and blocked sites, your yes before risky actions, a journal of every click.<br>`pip install tutela` |
+| 🎨 **[Pigmentum](https://github.com/lumantir/pigmentum)**<br><sub>your Canva</sub> | Let any AI use Canva. You approve. A guard between any AI client and your Canva account: saving, deleting pages, commenting and publishing wait for your yes, with export limits and a journal.<br>`pip install pigmentum` |
+
+Each project comes with a manifesto, and the first five with a thesis and a paper. If they help you or your institution, you can [support the work](https://lumantir.com/en/donate/).
+
+---
+
+### See the world
+
+The whole world, live: ships, aircraft, conflicts, markets, sky and sea. One screen, as it happens. **[Open the live globe →](https://lumantir.com)**
 
 <p align="center">
   <img src="https://lumantir.com/badge/world-risk.svg" alt="World risk">
   <img src="https://lumantir.com/badge/conflicts.svg" alt="Countries in conflict">
   <img src="https://lumantir.com/badge/ships-live.svg" alt="Ships live">
 </p>
-
----
-
-| 🌍 &nbsp;**See the world** | 🛡️ &nbsp;**Control your AI** |
-|---|---|
-| The planet as it is right now, in words anyone can follow: ships, aircraft, conflicts, markets and more, with forecasts that are stamped and checked later.<br><br>**[Open the live globe →](https://lumantir.com)** | Open-source tools for people and institutions that use AI and want to stay in charge of their data, their decisions, their memory, their browser and their designs.<br><br>**[Meet the 7 tools ↓](#keep-control-of-your-ai)** |
-
----
-
-### See the world
 
 Bring the live world into the tools you already use:
 
@@ -49,29 +76,9 @@ Every tool connects to Lumantir with your key from [lumantir.com/en/agente](http
 
 ---
 
-### Keep control of your AI
-
-> **We control the AI. Never the other way around.**
-
-Seven open-source projects, each for one moment where an institution starts to lose control of its AI. Free, MIT-licensed, and running on your own machine.
-
-| | Project | What it does | Get it |
-|---|---|---|---|
-| 🎭 | **[VelumOS](https://github.com/lumantir/velumos)** | Use AI on sensitive spreadsheets without sending identities. The AI sees only codes; names come back only on your screen. | `pip install velumos` · [open the page](https://lumantir.github.io/velumos/) |
-| 🏛️ | **[Dominium](https://github.com/lumantir/dominium)** | Who owns your AI: data, route, machine, exit and control. A skill for Claude that reviews an AI plan and returns a scorecard and a 30/90/180-day plan. | [Claude skill](https://github.com/lumantir/dominium/releases/latest) |
-| 🛡️ | **[Capistrum](https://github.com/lumantir/capistrum)** | No blank power of attorney. A permission firewall between an AI agent and its MCP tools. | `pip install capistrum` |
-| 🧾 | **[Probum](https://github.com/lumantir/probum)** | A verifiable receipt for every AI answer used in a decision: signed, hash-chained, checkable by anyone. | `pip install probum` |
-| 🗂️ | **[Archivum](https://github.com/lumantir/archivum)** | The institution's memory for AI, in plain files it owns, approved by a person and exportable at any time. | `pip install archivum-ai` |
-| 🧭 | **[Tutela](https://github.com/lumantir/tutela)** | An AI may use your browser, under guard: allowed and blocked sites, your yes before risky actions, a journal of every click. | `pip install tutela` |
-| 🎨 | **[Pigmentum](https://github.com/lumantir/pigmentum)** | Let any AI use Canva. You approve. A guard between any AI client and your Canva account: saving, deleting pages, commenting and publishing wait for your yes, with export limits and a journal. | `pip install pigmentum` |
-
-Each project comes with a manifesto, and the first five with a thesis and a paper. If they help you or your institution, you can [support the work](https://lumantir.com/en/donate/).
-
 Everything here is created and maintained by [Rafael Ward](https://rafacriou.com/).
 
 <p align="center"><a href="https://lumantir.com/en/donate/"><img alt="Support Lumantir: built by one person. Donate at lumantir.com/en/donate" src="https://raw.githubusercontent.com/lumantir/.github/main/assets/support.svg" width="720"></a></p>
-
----
 
 ### Find us
 
