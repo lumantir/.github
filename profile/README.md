@@ -51,9 +51,9 @@ Each project comes with a manifesto, and the first five with a thesis and a pape
 
 ### Also for DeepSeek Harness
 
-| | Plugin | What it does | Get it |
+| | Tool | What it does | Get it |
 |---|---|---|---|
-| 🎨 | **[Pictor](https://github.com/lumantir/pictor)** | Canva inside DeepSeek Harness: the AI designs, you approve. Create, edit and export designs in your Canva account; changes to an existing design wait for your yes. | `dsh plugin add github:lumantir/pictor` |
+| 🎨 | **[Pigmentum](https://github.com/lumantir/pigmentum)** | Let any AI use Canva. You approve. A guard between any AI client and your Canva account: saving, deleting pages, commenting and publishing wait for your yes, with export limits and a journal. | `pip install pigmentum` |
 ### Find us
 
 [lumantir.com](https://lumantir.com) · [X](https://x.com/Lumantir) · [Instagram](https://www.instagram.com/lumantirtech) · [YouTube](https://www.youtube.com/@lumantir)
