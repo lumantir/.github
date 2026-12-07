@@ -36,7 +36,7 @@ Every tool connects to Lumantir with your key from [lumantir.com/en/agente](http
 
 ### Keep control of your AI
 
-Five open-source projects for institutions that use AI and still want to own what matters: their data, their decisions and their memory. Free, MIT-licensed, and running on your own machine.
+Six open-source projects for people and institutions that use AI and still want to own what matters: their data, their decisions, their memory and their browser. Free, MIT-licensed, and running on your own machine.
 
 | | Project | What it does | Get it |
 |---|---|---|---|
@@ -45,8 +45,9 @@ Five open-source projects for institutions that use AI and still want to own wha
 | 🛡️ | **[Capistrum](https://github.com/lumantir/capistrum)** | No blank power of attorney. A permission firewall between an AI agent and its MCP tools. | `pip install capistrum` |
 | 🧾 | **[Probum](https://github.com/lumantir/probum)** | A verifiable receipt for every AI answer used in a decision: signed, hash-chained, checkable by anyone. | `pip install probum` |
 | 🗂️ | **[Archivum](https://github.com/lumantir/archivum)** | The institution's memory for AI, in plain files it owns, approved by a person and exportable at any time. | `pip install archivum-ai` |
+| 🧭 | **[Tutela](https://github.com/lumantir/tutela)** | An AI may use your browser, under guard: allowed and blocked sites, your yes before risky actions, a journal of every click. | `pip install tutela` |
 
-Each project comes with a manifesto, a thesis and a paper. If they help you or your institution, you can [support the work](https://lumantir.com/en/donate/).
+Each project comes with a manifesto, and the first five with a thesis and a paper. If they help you or your institution, you can [support the work](https://lumantir.com/en/donate/).
 
 ### Find us
 
