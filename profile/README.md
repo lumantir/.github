@@ -76,7 +76,7 @@ Every tool connects to Lumantir with your key from [lumantir.com/en/agente](http
 
 ---
 
-Everything here is created and maintained by [Rafael Ward](https://rafacriou.com/).
+<p align="center">Everything here is created and maintained by <a href="https://rafacriou.com/">Rafael Ward</a>.</p>
 
 <p align="center"><a href="https://lumantir.com/en/donate/"><img alt="Support Lumantir: built by one person. Donate at lumantir.com/en/donate" src="https://raw.githubusercontent.com/lumantir/.github/main/assets/support.svg" width="720"></a></p>
 
