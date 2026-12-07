@@ -4,7 +4,7 @@
 
 <h1 align="center">L U M A N T I R</h1>
 <p align="center"><b>We compute the future.</b></p>
-<p align="center">The whole world, live: ships, aircraft, conflicts, markets, sky and sea. One screen, as it happens.</p>
+<p align="center">The whole world, live: ships, aircraft, conflicts, markets, sky and sea. One screen, as it happens.<br>And open tools, so that whoever uses AI stays in charge of it.</p>
 
 <p align="center">
   <img src="https://lumantir.com/badge/world-risk.svg" alt="World risk">
@@ -14,7 +14,20 @@
 
 ---
 
-### Bring the world into your tools
+| 🌍 &nbsp;**See the world** | 🛡️ &nbsp;**Control your AI** |
+|---|---|
+| The planet as it is right now, in words anyone can follow: ships, aircraft, conflicts, markets and more, with forecasts that are stamped and checked later.<br><br>**[Open the live globe →](https://lumantir.com)** | Open-source tools for people and institutions that use AI and want to stay in charge of their data, their decisions, their memory, their browser and their designs.<br><br>**[Meet the 7 tools ↓](#keep-control-of-your-ai)** |
+
+---
+
+### See the world
+
+Bring the live world into the tools you already use:
+
+🏷️ [badges](https://github.com/lumantir/badges) · 🪟 [widget](https://github.com/lumantir/widget) · 📈 [weekly report](https://github.com/lumantir/weekly-report-action) · 🐍 [Python](https://github.com/lumantir/lumantir-py) · 🟨 [JavaScript](https://github.com/lumantir/lumantir-js) · 🧩 [VS Code](https://github.com/lumantir/vscode-lumantir) · ⚡ [Raycast](https://github.com/lumantir/raycast-lumantir) · 🗒️ [Obsidian](https://github.com/lumantir/obsidian-lumantir) · 🤖 [bots](https://github.com/lumantir/lumantir-bots) · 🏠 [Home Assistant](https://github.com/lumantir/home-assistant-lumantir) · ✳️ [Claude](https://github.com/lumantir/claude-plugin)
+
+<details>
+<summary><b>What each integration does</b></summary>
 
 | | Tool | What it does |
 |---|---|---|
@@ -32,11 +45,15 @@
 
 Every tool connects to Lumantir with your key from [lumantir.com/en/agente](https://lumantir.com/en/agente/). AI agents can also connect directly to the MCP server at `https://lumantir.com/mcp`.
 
+</details>
+
 ---
 
 ### Keep control of your AI
 
-Seven open-source projects for people and institutions that use AI and still want to own what matters: their data, their decisions, their memory, their browser and their designs. Free, MIT-licensed, and running on your own machine.
+> **We control the AI. Never the other way around.**
+
+Seven open-source projects, each for one moment where an institution starts to lose control of its AI. Free, MIT-licensed, and running on your own machine.
 
 | | Project | What it does | Get it |
 |---|---|---|---|
@@ -53,6 +70,8 @@ Each project comes with a manifesto, and the first five with a thesis and a pape
 Everything here is created and maintained by [Rafael Ward](https://rafacriou.com/).
 
 <p align="center"><a href="https://lumantir.com/en/donate/"><img alt="Support Lumantir: built by one person. Donate at lumantir.com/en/donate" src="https://raw.githubusercontent.com/lumantir/.github/main/assets/support.svg" width="720"></a></p>
+
+---
 
 ### Find us
 
