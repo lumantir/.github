@@ -52,7 +52,7 @@ Each project comes with a manifesto, and the first five with a thesis and a pape
 
 Everything here is created and maintained by [Rafael Ward](https://rafacriou.com/).
 
-<p align="center"><a href="https://lumantir.com/en/donate/"><img alt="Donate to Lumantir" src="https://img.shields.io/badge/Donate-support_the_work-F0A019?labelColor=0F0E0D&style=for-the-badge"></a></p>
+<p align="center"><a href="https://lumantir.com/en/donate/"><img alt="Support Lumantir: built by one person. Donate at lumantir.com/en/donate" src="https://raw.githubusercontent.com/lumantir/.github/main/assets/support.svg" width="720"></a></p>
 
 ### Find us
 
