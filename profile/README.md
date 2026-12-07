@@ -49,7 +49,7 @@ Six open-source projects for people and institutions that use AI and still want 
 
 Each project comes with a manifesto, and the first five with a thesis and a paper. If they help you or your institution, you can [support the work](https://lumantir.com/en/donate/).
 
-### Also for DeepSeek Harness
+### Let any AI use Canva
 
 | | Tool | What it does | Get it |
 |---|---|---|---|
