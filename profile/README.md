@@ -22,18 +22,18 @@ Open-source tools so that whoever uses AI stays in charge of it: their data, the
 
 | Tool | What it does |
 |---|---|
-| 1 · 🏛️ **[Dominium](https://github.com/lumantir/dominium)**<br><sub>the diagnosis</sub> | Who owns your AI: data, route, machine, exit and control. A skill for Claude that reviews an AI plan and returns a scorecard and a 30/90/180-day plan.<br>[Claude skill](https://github.com/lumantir/dominium/releases/latest) |
-| 2 · 🎭 **[VelumOS](https://github.com/lumantir/velumos)**<br><sub>what leaves</sub> | Use AI on sensitive spreadsheets without sending identities. The AI sees only codes; names come back only on your screen.<br>`pip install velumos` · [open the page](https://lumantir.github.io/velumos/) |
-| 3 · 🛡️ **[Capistrum](https://github.com/lumantir/capistrum)**<br><sub>what the agent does</sub> | No blank power of attorney. A permission firewall between an AI agent and its MCP tools.<br>`pip install capistrum` |
-| 4 · 🧾 **[Probum](https://github.com/lumantir/probum)**<br><sub>what can be proved</sub> | A verifiable receipt for every AI answer used in a decision: signed, hash-chained, checkable by anyone.<br>`pip install probum` |
-| 5 · 🗂️ **[Archivum](https://github.com/lumantir/archivum)**<br><sub>what stays</sub> | The institution's memory for AI, in plain files it owns, approved by a person and exportable at any time.<br>`pip install archivum-ai` |
+| 1 · 🏛️ **[Dominium](https://github.com/lumantir/dominium)**<br><sub>the diagnosis</sub> | Who owns your AI: data, route, machine, exit and control. A skill for Claude that reviews an AI plan and returns a scorecard and a 30/90/180-day plan.<br>[Claude skill](https://github.com/lumantir/dominium/releases/latest) |
+| 2 · 🎭 **[VelumOS](https://github.com/lumantir/velumos)**<br><sub>what leaves</sub> | Use AI on sensitive spreadsheets without sending identities. The AI sees only codes; names come back only on your screen.<br>`pip install velumos` · [open the page](https://lumantir.github.io/velumos/) |
+| 3 · 🛡️ **[Capistrum](https://github.com/lumantir/capistrum)**<br><sub>what the agent does</sub> | No blank power of attorney. A permission firewall between an AI agent and its MCP tools.<br>`pip install capistrum` |
+| 4 · 🧾 **[Probum](https://github.com/lumantir/probum)**<br><sub>what can be proved</sub> | A verifiable receipt for every AI answer used in a decision: signed, hash-chained, checkable by anyone.<br>`pip install probum` |
+| 5 · 🗂️ **[Archivum](https://github.com/lumantir/archivum)**<br><sub>what stays</sub> | The institution's memory for AI, in plain files it owns, approved by a person and exportable at any time.<br>`pip install archivum-ai` |
 
 **AI in your apps, under guard.** The same idea for the tools you already use every day: the AI may use them, but your rules decide.
 
 | Tool | What it does |
 |---|---|
-| 🧭 **[Tutela](https://github.com/lumantir/tutela)**<br><sub>your browser</sub> | An AI may use your browser, under guard: allowed and blocked sites, your yes before risky actions, a journal of every click.<br>`pip install tutela` |
-| 🎨 **[Pigmentum](https://github.com/lumantir/pigmentum)**<br><sub>your Canva</sub> | Let any AI use Canva. You approve. A guard between any AI client and your Canva account: saving, deleting pages, commenting and publishing wait for your yes, with export limits and a journal.<br>`pip install pigmentum` |
+| 🧭 **[Tutela](https://github.com/lumantir/tutela)**<br><sub>your browser</sub> | An AI may use your browser, under guard: allowed and blocked sites, your yes before risky actions, a journal of every click.<br>`pip install tutela` |
+| 🎨 **[Pigmentum](https://github.com/lumantir/pigmentum)**<br><sub>your Canva</sub> | Let any AI use Canva. You approve. A guard between any AI client and your Canva account: saving, deleting pages, commenting and publishing wait for your yes, with export limits and a journal.<br>`pip install pigmentum` |
 
 Each project comes with a manifesto, and the first five with a thesis and a paper. If they help you or your institution, you can [support the work](https://lumantir.com/en/donate/).
 
